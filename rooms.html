@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rooms | Crestview Hotel</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-container">
+      <img src="assets/images/logo.png" alt="Crestview Hotel Logo" class="logo" />
+      <h1 class="site-name">CRESTVIEW HOTEL</h1>
+    </div>
+    <nav class="navbar">
+      <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="rooms-intro">
+    <h2>Our Rooms</h2>
+    <p>Choose from a range of elegant accommodations designed for comfort, style, and relaxation.</p>
+  </section>
+
+  <!-- Room Filter -->
+  <section class="room-filter">
+    <label for="room-type">Filter by Room Type:</label>
+    <select id="room-type">
+      <option value="all">All Rooms</option>
+      <option value="deluxe">Deluxe Room</option>
+      <option value="executive">Executive Suite</option>
+      <option value="presidential">Presidential Suite</option>
+    </select>
+  </section>
+
+  <!-- Room Cards -->
+  <section class="room-cards">
+    <div class="room-card" data-type="deluxe">
+      <img src="assets/images/room1.jpg" alt="Deluxe Room" />
+      <h3>Deluxe Room</h3>
+      <p>Spacious and serene, with a king-size bed, balcony view, and premium amenities.</p>
+      <button class="details-button" data-modal="modal-deluxe">View Details</button>
+      <a href="contact.html" class="book-button">Book Now</a>
+    </div>
+    <div class="room-card" data-type="executive">
+      <img src="assets/images/room2.jpg" alt="Executive Suite" />
+      <h3>Executive Suite</h3>
+      <p>Perfect for business or leisure, with a separate lounge, workspace, and luxury bath.</p>
+      <button class="details-button" data-modal="modal-executive">View Details</button>
+      <a href="contact.html" class="book-button">Book Now</a>
+    </div>
+    <div class="room-card" data-type="presidential">
+      <img src="assets/images/room3.jpg" alt="Presidential Suite" />
+      <h3>Presidential Suite</h3>
+      <p>Our finest offering — expansive layout, private terrace, and personalized service.</p>
+      <button class="details-button" data-modal="modal-presidential">View Details</button>
+      <a href="contact.html" class="book-button">Book Now</a>
+    </div>
+  </section>
+
+  <!-- WhatsApp Inquiry -->
+  <section class="whatsapp-inquiry">
+    <p>Need help choosing a room?</p>
+    <a href="https://wa.me/233502180586?text=Hi%20Crestview%20Hotel%2C%20I%20have%20a%20question%20about%20your%20rooms." 
+       target="_blank" rel="noopener noreferrer" class="whatsapp-button">
+      Chat on WhatsApp
+    </a>
+  </section>
+
+  <!-- Room Detail Modals -->
+  <div class="room-modal" id="modal-deluxe">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h3>Deluxe Room</h3>
+      <p>Enjoy a plush king-size bed, private balcony, high-speed Wi-Fi, air conditioning, and a marble bathroom with rainfall shower.</p>
+      <img src="assets/images/room1.jpg" alt="Deluxe Room Detail" />
+    </div>
+  </div>
+
+  <div class="room-modal" id="modal-executive">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h3>Executive Suite</h3>
+      <p>Includes a separate lounge, work desk, minibar, luxury bath, and complimentary breakfast. Ideal for business travelers.</p>
+      <img src="assets/images/room2.jpg" alt="Executive Suite Detail" />
+    </div>
+  </div>
+
+  <div class="room-modal" id="modal-presidential">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h3>Presidential Suite</h3>
+      <p>Features a private terrace, living and dining area, personal concierge, and panoramic city views. Ultimate luxury.</p>
+      <img src="assets/images/room3.jpg" alt="Presidential Suite Detail" />
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

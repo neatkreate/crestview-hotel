@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amenities | Crestview Hotel</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-container">
+      <img src="assets/images/logo.png" alt="Crestview Hotel Logo" class="logo" />
+      <h1 class="site-name">CRESTVIEW HOTEL</h1>
+    </div>
+    <nav class="navbar">
+      <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="amenities.html" class="active">Amenities</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="amenities-intro">
+    <h2>Our Amenities</h2>
+    <p>Discover the world-class facilities that make your stay unforgettable.</p>
+  </section>
+
+  <section class="amenities-grid">
+    <div class="amenity-card">
+      <img src="assets/icons/pool.jpg" alt="Infinity Pool" />
+      <h3>Infinity Pool</h3>
+      <p>Relax and unwind with panoramic views from our rooftop infinity pool.</p>
+      <button class="details-button" data-modal="modal-pool">View Details</button>
+    </div>
+    <div class="amenity-card">
+      <img src="assets/icons/spa.jpg" alt="Luxury Spa" />
+      <h3>Luxury Spa</h3>
+      <p>Rejuvenate with massages, facials, and holistic treatments in a serene environment.</p>
+      <button class="details-button" data-modal="modal-spa">View Details</button>
+    </div>
+    <div class="amenity-card">
+      <img src="assets/icons/dining.jpg" alt="Fine Dining" />
+      <h3>Fine Dining</h3>
+      <p>Enjoy gourmet cuisine crafted by top chefs in our elegant restaurant.</p>
+      <button class="details-button" data-modal="modal-dining">View Details</button>
+    </div>
+    <div class="amenity-card">
+      <img src="assets/icons/gym.jpg" alt="Fitness Center" />
+      <h3>Fitness Center</h3>
+      <p>Stay active with state-of-the-art equipment and personal training sessions.</p>
+      <button class="details-button" data-modal="modal-gym">View Details</button>
+    </div>
+    <div class="amenity-card">
+      <img src="assets/icons/wifi.jpg" alt="Free Wi-Fi" />
+      <h3>Free Wi-Fi</h3>
+      <p>Stay connected with high-speed internet throughout the hotel.</p>
+      <button class="details-button" data-modal="modal-wifi">View Details</button>
+    </div>
+    <div class="amenity-card">
+      <img src="assets/icons/parking.jpg" alt="Secure Parking" />
+      <h3>Secure Parking</h3>
+      <p>Convenient on-site parking with 24/7 security for peace of mind.</p>
+      <button class="details-button" data-modal="modal-parking">View Details</button>
+    </div>
+  </section>
+
+  <section class="whatsapp-inquiry">
+    <p>Want to know more about our amenities?</p>
+    <a href="https://wa.me/233502180586?text=Hi%20Crestview%20Hotel%2C%20I%20would%20like%20to%20know%20more%20about%20your%20amenities." 
+       target="_blank" rel="noopener noreferrer" class="whatsapp-button">
+      Chat on WhatsApp
+    </a>
+  </section>
+
+  <!-- Amenity Detail Modals -->
+  <div class="room-modal" id="modal-pool">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h3>Infinity Pool</h3>
+      <p>Our rooftop infinity pool offers breathtaking city views, poolside bar service, and private cabanas.</p>
+      <img src="assets/images/pool.jpg" alt="Infinity Pool Detail" />
+    </div>
+  </div>
+
+  <div class="room-modal" id="modal-spa">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h3>Luxury Spa</h3>
+      <p>Indulge in massages, aromatherapy, sauna sessions, and personalized wellness treatments.</p>
+      <img src="assets/images/spa.jpg" alt="Luxury Spa Detail" />
+    </div>
+  </div>
+
+  <div class="room-modal" id="modal-dining">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h3>Fine Dining</h3>
+      <p>Our restaurant features international cuisine, curated wine lists, and candlelit ambiance.</p>
+      <img src="assets/images/dining.jpg" alt="Fine Dining Detail" />
+    </div>
+  </div>
+
+  <div class="room-modal" id="modal-gym">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h3>Fitness Center</h3>
+      <p>Equipped with cardio machines, free weights, yoga studio, and personal trainers.</p>
+      <img src="assets/images/gym.jpg" alt="Fitness Center Detail" />
+    </div>
+  </div>
+
+  <div class="room-modal" id="modal-wifi">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h3>Free Wi-Fi</h3>
+      <p>Enjoy unlimited high-speed internet across all rooms, lounges, and public spaces.</p>
+      <img src="assets/images/wifi.jpg" alt="Wi-Fi Detail" />
+    </div>
+  </div>
+
+  <div class="room-modal" id="modal-parking">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h3>Secure Parking</h3>
+      <p>On-site parking with 24/7 surveillance, valet service, and electric vehicle charging stations.</p>
+      <img src="assets/images/parking.jpg" alt="Parking Detail" />
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
